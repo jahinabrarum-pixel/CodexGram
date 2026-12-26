@@ -1,0 +1,6 @@
+{
+  "name": "Codexgram",
+  "description": "A clean photo-sharing and messaging community app migrated from burakorkmez/codexgram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
